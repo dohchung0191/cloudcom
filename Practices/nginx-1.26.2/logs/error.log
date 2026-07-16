@@ -1,0 +1,9 @@
+2026/07/16 08:41:18 [error] 536#27736: *1 CreateFile() "D:\Lecture Notes\2026-2CloudComputing\cloudcom\Practices\nginx-1.26.2/html/favicon.ico" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: localhost, request: "GET /favicon.ico HTTP/1.1", host: "localhost", referrer: "http://localhost/"
+2026/07/16 08:48:00 [notice] 15516#620: signal process started
+2026/07/16 08:49:14 [error] 8840#29584: *1 CreateFile() "D:\Lecture Notes\2026-2CloudComputing\cloudcom\Practices\nginx-1.26.2/html/favicon.ico" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: localhost, request: "GET /favicon.ico HTTP/1.1", host: "localhost", referrer: "http://localhost/"
+2026/07/16 08:49:55 [notice] 19608#28868: signal process started
+2026/07/16 08:51:10 [notice] 25008#13784: signal process started
+2026/07/16 08:51:10 [error] 25008#13784: CreateFile() "D:\Lecture Notes\2026-2CloudComputing\cloudcom\Practices\nginx-1.26.2/logs/nginx.pid" failed (2: The system cannot find the file specified)
+2026/07/16 08:59:44 [notice] 30196#25620: signal process started
+2026/07/16 09:03:48 [error] 25872#9944: *1 CreateFile() "D:\Lecture Notes\2026-2CloudComputing\cloudcom\Practices\nginx-1.26.2/html/favicon.ico" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: localhost, request: "GET /favicon.ico HTTP/1.1", host: "localhost", referrer: "http://localhost/"
+2026/07/16 09:03:51 [error] 25872#9944: *1 CreateFile() "D:\Lecture Notes\2026-2CloudComputing\cloudcom\Practices\nginx-1.26.2/html/favicon.ico" failed (2: The system cannot find the file specified), client: 127.0.0.1, server: localhost, request: "GET /favicon.ico HTTP/1.1", host: "localhost", referrer: "http://localhost/"

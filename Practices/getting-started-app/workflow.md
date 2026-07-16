@@ -598,7 +598,7 @@ GET /js/app.js              →  src/static/js/app.js
 
 > **핵심 한 줄 요약**  
 > `express.static(__dirname + '/static')` 은 `src/static/` 폴더를 웹 루트(`/`)로 지정하며,  
-> 경로가 `/`이면 **`index.html`을 자동으로 찾아 응답**합니다.  
+> `app.get('/')` 같은 **별도의 루트 라우트 정의 없이도** 경로가 `/`이면 **`index.html`을 자동으로 찾아 응답**합니다.  
 > `/items` 처럼 파일이 없는 경로는 그대로 다음 라우트 핸들러로 넘어갑니다.
 
 ---

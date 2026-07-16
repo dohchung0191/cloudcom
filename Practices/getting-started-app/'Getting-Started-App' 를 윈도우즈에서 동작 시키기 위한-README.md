@@ -1,21 +1,18 @@
-# Getting Started Todo App
-윈도우즈 환경에서 동작 시키기 위해,
-'node.js' 설치 필요
-'node.js' 설치시에 ('npm' 은 자동 설치됨)
+# 'Getting-Started-App' 윈도우즈에서 동작 시키기 위한 가이드
 
-필요시에, vscode 설치 (반드시 필요한 것은 아님)
-이후 아래와 같이 backend 서버 프로그램 환경 설치  및 기동 시작 , client 프로그램 환경 설치 , CORS 문제 해결을 위해, client 폴더에 있는
-'vite.config.js' 아래 지시대로 수정 및 기동 시작
+#### 윈도우즈 환경에서 동작 시키기 위해,
+#### 'node.js' 설치 필요
+#### 'node.js' 설치시에 'npm' 은 자동 설치됨
+#### 필요시에, vscode 설치 (반드시 필요한 것은 아님)
 
 
-## Backend 서버 프로그램 환경 설치 및 기동 시작
-
-cd getting-started-todo-app/backend
+## Development Mode (Local 에서 수행)
 npm install 
 npm run dev
-
-### 서버는 http://localhost:3000 에서 동작 시작
-
+###  이후, http://localhost:3000
+## Production Mode (Local 에서 수행)
+npm run build
+###
 ## Client 프로그램 환경 설치, 'vite.config.js' 수정 및 기동 시작
 cd getting-started-todo-app/client
 
