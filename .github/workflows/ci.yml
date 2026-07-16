@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - main
+  workflow_dispatch: # 👈 이 한 줄을 추가하면 GitHub 웹사이트에 수동 실행 버튼이 활성화됩니다!
 
 jobs:
   build-and-push:
