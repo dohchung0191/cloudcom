@@ -30,7 +30,7 @@ jobs:
       - name: Build and push Docker image
         uses: docker/build-push-action@v5
         with:
-          context: .
+          context: ./Practices/getting-started-app
           file: ./Practices/getting-started-app/Dockerfile # Dockerfile 위치 (루트에 없다면 경로 수정 필요)
           push: true
           # 최신 버전(latest) 태그와 커밋 해시(${{ github.sha }}) 태그를 동시에 생성합니다.
