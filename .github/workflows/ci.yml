@@ -31,9 +31,9 @@ jobs:
         uses: docker/build-push-action@v5
         with:
           context: .
-          file: ./Dockerfile # Dockerfile 위치 (루트에 없다면 경로 수정 필요)
+          file: ./Practices/getting-started-app/Dockerfile # Dockerfile 위치 (루트에 없다면 경로 수정 필요)
           push: true
           # 최신 버전(latest) 태그와 커밋 해시(${{ github.sha }}) 태그를 동시에 생성합니다.
           tags: |
-            ${{ secrets.DOCKERHUB_USERNAME }}/my-app:latest
-            ${{ secrets.DOCKERHUB_USERNAME }}/my-app:${{ github.sha }}
+            ${{ secrets.DOCKERHUB_USERNAME }}/cloudcom:getting-started
+            ${{ secrets.DOCKERHUB_USERNAME }}/cloudcom:${{ github.sha }}
